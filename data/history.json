@@ -9530,6 +9530,24 @@
           "confidence": 69
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "session": "PAGI",
+      "saved_at": "2026-11-29T02:44:19+07:00",
+      "signals": [
+        {
+          "coin_id": "pepe",
+          "symbol": "PEPE",
+          "name": "Pepe",
+          "action": "SELL",
+          "entry": 3.37e-06,
+          "sl": 3.3983539987497094e-06,
+          "tp1": 3.3321946683337206e-06,
+          "tp2": 3.313292002500581e-06,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
