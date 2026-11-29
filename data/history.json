@@ -9577,6 +9577,57 @@
           "confidence": 69
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "session": "PAGI",
+      "saved_at": "2026-11-30T03:07:58+07:00",
+      "signals": [
+        {
+          "coin_id": "monero",
+          "symbol": "XMR",
+          "name": "Monero",
+          "action": "SELL",
+          "entry": 408.0,
+          "sl": 415.5673762503674,
+          "tp1": 397.9101649995102,
+          "tp2": 392.8652474992653,
+          "confidence": 63
+        },
+        {
+          "coin_id": "sei-network",
+          "symbol": "SEI",
+          "name": "Sei",
+          "action": "BUY",
+          "entry": 0.03842769,
+          "sl": 0.038053672556832424,
+          "tp1": 0.03892637992422344,
+          "tp2": 0.03917572488633515,
+          "confidence": 69
+        },
+        {
+          "coin_id": "world-liberty-financial",
+          "symbol": "WLFI",
+          "name": "World Liberty Financial",
+          "action": "SELL",
+          "entry": 0.01592458,
+          "sl": 0.016528752727232112,
+          "tp1": 0.01511901636369052,
+          "tp2": 0.01471623454553578,
+          "confidence": 63
+        },
+        {
+          "coin_id": "dgrid-ai",
+          "symbol": "DGAI",
+          "name": "DGrid AI",
+          "action": "SELL",
+          "entry": 0.845208,
+          "sl": 0.8563476730645257,
+          "tp1": 0.8303551025806323,
+          "tp2": 0.8229286538709485,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
