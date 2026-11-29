@@ -9548,6 +9548,35 @@
           "confidence": 63
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "session": "MALAM",
+      "saved_at": "2026-11-29T13:21:24+07:00",
+      "signals": [
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "SELL",
+          "entry": 1.049,
+          "sl": 1.0566027854788733,
+          "tp1": 1.0388629526948354,
+          "tp2": 1.0337944290422534,
+          "confidence": 76
+        },
+        {
+          "coin_id": "sentient",
+          "symbol": "SENT",
+          "name": "Sentient",
+          "action": "BUY",
+          "entry": 0.02530812,
+          "sl": 0.02490889750481079,
+          "tp1": 0.025840416660252278,
+          "tp2": 0.026106564990378417,
+          "confidence": 69
+        }
+      ]
     }
   ]
 }
