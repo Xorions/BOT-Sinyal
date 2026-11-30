@@ -9628,6 +9628,24 @@
           "confidence": 63
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "session": "MALAM",
+      "saved_at": "2026-11-30T14:01:25+07:00",
+      "signals": [
+        {
+          "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+          "symbol": "SOXLB",
+          "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+          "action": "BUY",
+          "entry": 40.07,
+          "sl": 39.49905219237852,
+          "tp1": 40.831263743495306,
+          "tp2": 41.211895615242966,
+          "confidence": 76
+        }
+      ]
     }
   ]
 }
