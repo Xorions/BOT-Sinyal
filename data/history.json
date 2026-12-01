@@ -9646,6 +9646,46 @@
           "confidence": 76
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "session": "PAGI",
+      "saved_at": "2026-12-01T08:27:01+07:00",
+      "signals": [
+        {
+          "coin_id": "rain",
+          "symbol": "RAIN",
+          "name": "Rain",
+          "action": "SELL",
+          "entry": 0.00256376,
+          "sl": 0.0027534587363789997,
+          "tp1": 0.002310828351494667,
+          "tp2": 0.0021843625272420005,
+          "confidence": 69
+        },
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00282461,
+          "sl": 0.0027822012167695973,
+          "tp1": 0.0028811550443072036,
+          "tp2": 0.0029094275664608054,
+          "confidence": 69
+        },
+        {
+          "coin_id": "sky",
+          "symbol": "SKY",
+          "name": "Sky",
+          "action": "BUY",
+          "entry": 0.04982353,
+          "sl": 0.049070847690066144,
+          "tp1": 0.05082710641324514,
+          "tp2": 0.05132889461986771,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
