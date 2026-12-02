@@ -9686,6 +9686,68 @@
           "confidence": 63
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "session": "MALAM",
+      "saved_at": "2026-12-02T17:24:56+07:00",
+      "signals": [
+        {
+          "coin_id": "evaa-protocol",
+          "symbol": "EVAA",
+          "name": "EVAA Protocol",
+          "action": "BUY",
+          "entry": 18.5,
+          "sl": 17.40997216119451,
+          "tp1": 19.953370451740653,
+          "tp2": 20.68005567761098,
+          "confidence": 63
+        },
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "SELL",
+          "entry": 0.02654692,
+          "sl": 0.026879355756835362,
+          "tp1": 0.02610367232421952,
+          "tp2": 0.02588204848632928,
+          "confidence": 63
+        },
+        {
+          "coin_id": "pendle",
+          "symbol": "PENDLE",
+          "name": "Pendle",
+          "action": "SELL",
+          "entry": 1.18,
+          "sl": 1.187795327602573,
+          "tp1": 1.1696062298632357,
+          "tp2": 1.1644093447948536,
+          "confidence": 63
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "SELL",
+          "entry": 0.240113,
+          "sl": 0.2421835841172976,
+          "tp1": 0.23735222117693652,
+          "tp2": 0.2359718317654048,
+          "confidence": 69
+        },
+        {
+          "coin_id": "rain",
+          "symbol": "RAIN",
+          "name": "Rain",
+          "action": "SELL",
+          "entry": 0.00213852,
+          "sl": 0.002197843454168652,
+          "tp1": 0.002059422061108464,
+          "tp2": 0.0020198730916626963,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
