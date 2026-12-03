@@ -9748,6 +9748,57 @@
           "confidence": 63
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "session": "MALAM",
+      "saved_at": "2026-12-03T21:44:52+07:00",
+      "signals": [
+        {
+          "coin_id": "memecore",
+          "symbol": "M",
+          "name": "MemeCore",
+          "action": "SELL",
+          "entry": 0.690186,
+          "sl": 0.6989955782172711,
+          "tp1": 0.6784398957103052,
+          "tp2": 0.6725668435654577,
+          "confidence": 76
+        },
+        {
+          "coin_id": "ape-and-pepe",
+          "symbol": "APEPE",
+          "name": "Ape and Pepe",
+          "action": "BUY",
+          "entry": 1.69e-06,
+          "sl": 1.6550255085328422e-06,
+          "tp1": 1.7366326552895434e-06,
+          "tp2": 1.7599489829343153e-06,
+          "confidence": 63
+        },
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.04007089,
+          "sl": 0.03852565719928146,
+          "tp1": 0.042131200400958045,
+          "tp2": 0.04316135560143707,
+          "confidence": 82
+        },
+        {
+          "coin_id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+          "symbol": "SOXLB",
+          "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+          "action": "BUY",
+          "entry": 44.11,
+          "sl": 42.594984759307444,
+          "tp1": 46.13002032092341,
+          "tp2": 47.14003048138511,
+          "confidence": 76
+        }
+      ]
     }
   ]
 }
