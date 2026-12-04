@@ -9799,6 +9799,57 @@
           "confidence": 76
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "session": "MALAM",
+      "saved_at": "2026-12-04T20:13:57+07:00",
+      "signals": [
+        {
+          "coin_id": "sonic-3",
+          "symbol": "S",
+          "name": "Sonic",
+          "action": "BUY",
+          "entry": 0.02816736,
+          "sl": 0.027720380140516945,
+          "tp1": 0.028763333145977406,
+          "tp2": 0.02906131971896611,
+          "confidence": 69
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins",
+          "action": "SELL",
+          "entry": 0.00387834,
+          "sl": 0.003956068125663806,
+          "tp1": 0.0037747024991149256,
+          "tp2": 0.003722883748672388,
+          "confidence": 63
+        },
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "BUY",
+          "entry": 0.137964,
+          "sl": 0.13574849174026635,
+          "tp1": 0.1409180110129782,
+          "tp2": 0.14239501651946732,
+          "confidence": 63
+        },
+        {
+          "coin_id": "zcash",
+          "symbol": "ZEC",
+          "name": "Zcash",
+          "action": "BUY",
+          "entry": 922.27,
+          "sl": 902.525755564276,
+          "tp1": 948.595659247632,
+          "tp2": 961.758488871448,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
