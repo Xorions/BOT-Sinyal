@@ -9879,6 +9879,24 @@
           "confidence": 63
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "session": "PAGI",
+      "saved_at": "2026-12-06T03:03:52+07:00",
+      "signals": [
+        {
+          "coin_id": "aero",
+          "symbol": "AERO",
+          "name": "Aero",
+          "action": "SELL",
+          "entry": 0.303605,
+          "sl": 0.3112324473410048,
+          "tp1": 0.29343507021199366,
+          "tp2": 0.28835010531799043,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
