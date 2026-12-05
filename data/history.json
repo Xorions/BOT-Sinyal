@@ -9850,6 +9850,35 @@
           "confidence": 63
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "session": "MALAM",
+      "saved_at": "2026-12-05T13:43:43+07:00",
+      "signals": [
+        {
+          "coin_id": "monad",
+          "symbol": "MON",
+          "name": "Monad",
+          "action": "SELL",
+          "entry": 0.00795129,
+          "sl": 0.00820024579488899,
+          "tp1": 0.007619348940148014,
+          "tp2": 0.0074533784102220205,
+          "confidence": 63
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "SELL",
+          "entry": 0.729356,
+          "sl": 0.7489933442693898,
+          "tp1": 0.7031728743074802,
+          "tp2": 0.6900813114612203,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
