@@ -9912,7 +9912,8 @@
           "sl": 0.09509032846991244,
           "tp1": 0.0906562287067834,
           "tp2": 0.0893893430601751,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT SL"
         },
         {
           "coin_id": "starknet",
@@ -9923,7 +9924,8 @@
           "sl": 0.05717917590222313,
           "tp1": 0.06763443213036915,
           "tp2": 0.07062164819555374,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "injective-protocol",
@@ -9934,6 +9936,36 @@
           "sl": 4.920924222216044,
           "tp1": 4.662101037045274,
           "tp2": 4.5881515555679115,
+          "confidence": 63,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "session": "PAGI",
+      "saved_at": "2026-12-07T03:04:13+07:00",
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.06491,
+          "sl": 0.05857262337619098,
+          "tp1": 0.07124737662380902,
+          "tp2": 0.07441606493571352,
+          "confidence": 63
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.066147,
+          "sl": 0.06469337726976776,
+          "tp1": 0.06760062273023223,
+          "tp2": 0.06832743409534835,
           "confidence": 63
         }
       ]
