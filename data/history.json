@@ -9897,6 +9897,46 @@
           "confidence": 63
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "session": "MALAM",
+      "saved_at": "2026-12-06T13:30:46+07:00",
+      "signals": [
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.09319,
+          "sl": 0.09509032846991244,
+          "tp1": 0.0906562287067834,
+          "tp2": 0.0893893430601751,
+          "confidence": 63
+        },
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.06166,
+          "sl": 0.05717917590222313,
+          "tp1": 0.06763443213036915,
+          "tp2": 0.07062164819555374,
+          "confidence": 63
+        },
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "SELL",
+          "entry": 4.81,
+          "sl": 4.920924222216044,
+          "tp1": 4.662101037045274,
+          "tp2": 4.5881515555679115,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
