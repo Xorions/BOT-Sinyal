@@ -33,6 +33,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MTF_SCAN_LIMIT: ${{ vars.MTF_SCAN_LIMIT }}
           CONFLUENCE_MIN: ${{ vars.CONFLUENCE_MIN }}
+          REQUIRE_CONFLUENCE_CORE: ${{ vars.REQUIRE_CONFLUENCE_CORE }}
+          ATR_SL_MULT: ${{ vars.ATR_SL_MULT }}
         run: python bot.py
 
       - name: Commit & push history sinyal

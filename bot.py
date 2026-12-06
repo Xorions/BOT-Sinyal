@@ -29,6 +29,7 @@ from data.history import (
     format_evaluation,
     load_last_entry,
     session_label,
+    store_results,
 )
 from data.market import coin_price_map, get_prices_for_ids, get_top_coins
 from signals.engine import format_message, rank_signals
@@ -72,6 +73,10 @@ def evaluate_previous_session(coins: list) -> str:
             price_map.update(get_prices_for_ids(missing_ids))
         except Exception as exc:  # noqa: BLE001 - evaluasi tidak boleh menggagalkan briefing
             log.warning("Gagal mengambil harga evaluasi sesi sebelumnya: %s", exc)
+    try:
+        store_results(prev_entry, price_map)
+    except Exception as exc:  # noqa: BLE001 - penyimpanan hasil tak boleh menggagalkan briefing
+        log.warning("Gagal menyimpan hasil evaluasi sesi sebelumnya: %s", exc)
     return format_evaluation(prev_entry, price_map)
 
 

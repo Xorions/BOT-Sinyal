@@ -32,10 +32,21 @@ MTF_SCAN_LIMIT: int = _env_int("MTF_SCAN_LIMIT", 6)
 # Minimal kategori Confluence yang harus selaras sebelum sinyal dipromosikan
 # dari NEUTRAL menjadi BUY/SELL (kategori: SMC/OB, S&D/S&R, MACD/RSI, Whale/Vol).
 CONFLUENCE_MIN: int = _env_int("CONFLUENCE_MIN", 2)
+# Minimal cek selaras WAJIB dari kategori inti (S&D/S&R + MACD/RSI) agar sinyal
+# BUY/SELL valid. 0 = nonaktif (perilaku lama). Mencegah sinyal yang hanya
+# bermodal SMC/OB (contoh: SMC/OB 2/2, tapi S&D/S&R 0/2 & MACD/RSI 0/2) lolos.
+REQUIRE_CONFLUENCE_CORE: int = _env_int("REQUIRE_CONFLUENCE_CORE", 1)
 # SL/TP berbasis ATR (timeframe 1H). TP1 = 2x ATR, TP2 = 3x ATR.
-ATR_SL_MULT: float = _env_float("ATR_SL_MULT", 1.5)
+# ATR_SL_MULT dinaikkan dari 1.5x ke 2.0x karena 1.5x ATR terlalu rapat di
+# kondisi volatilitas tinggi (sering kena wick -> HIT SL sebelum arah terbentuk).
+ATR_SL_MULT: float = _env_float("ATR_SL_MULT", 2.0)
 ATR_TP1_MULT: float = _env_float("ATR_TP1_MULT", 2.0)
 ATR_TP2_MULT: float = _env_float("ATR_TP2_MULT", 3.0)
+# SL juga dipasang di luar Key Level terdekat (swing low/high) bila lebih aman:
+# buffer di luar level (dalam satuan ATR) dan lebar maksimal SL (dalam ATR)
+# agar risk-reward tidak rusak (SL terlalu jauh dari entry).
+SWING_SL_BUFFER_MULT: float = _env_float("SWING_SL_BUFFER_MULT", 0.5)
+MAX_SL_MULT: float = _env_float("MAX_SL_MULT", 2.5)
 # Ambang deteksi Whale Spike (volume 1H vs rata-rata 20 bar sebelumnya).
 WHALE_VOLUME_MULT: float = _env_float("WHALE_VOLUME_MULT", 2.5)
 

@@ -3,6 +3,7 @@
 import os
 import tempfile
 import unittest
+from datetime import timedelta
 
 import data.history as history
 from signals.engine import ACTION_BUY, ACTION_SELL, Signal
@@ -75,6 +76,80 @@ class TestSessions(SessionTestCase):
         )
         entry = history.load_last_entry(session=history.SESSION_MALAM)
         self.assertEqual(entry.get("session", history.DEFAULT_SESSION), history.DEFAULT_SESSION)
+
+
+class TestWinRate(SessionTestCase):
+    def _entry_with_results(self, date, results):
+        return {
+            "date": date,
+            "session": history.SESSION_PAGI,
+            "signals": [
+                {
+                    "coin_id": f"coin-{index}",
+                    "symbol": f"S{index}",
+                    "action": ACTION_BUY,
+                    "entry": 1.0,
+                    "sl": 0.9,
+                    "tp1": 1.05,
+                    "tp2": 1.10,
+                    "result": result,
+                }
+                for index, result in enumerate(results)
+            ],
+        }
+
+    def test_store_results_persists_result(self):
+        history.append_signals(
+            [_signal("BTC", "bitcoin", price=100.0)], session=history.SESSION_PAGI
+        )
+        entry = history.load_last_entry(session=history.SESSION_MALAM)
+        price_map = {"bitcoin": {"current_price": 112.0, "high_24h": 115.0, "low_24h": 99.0}}
+        history.store_results(entry, price_map)
+        saved = history.load_entries()[0]
+        self.assertEqual(saved["signals"][0]["result"], history.RESULT_TP2)
+
+    def test_win_rate_summary_excludes_floating_and_old_entries(self):
+        now = history._now_wib()
+        old_date = (now - timedelta(days=8)).strftime("%Y-%m-%d")
+        today = now.strftime("%Y-%m-%d")
+        history._save_entries(
+            [
+                self._entry_with_results(
+                    today,
+                    [history.RESULT_TP2, history.RESULT_TP1, history.RESULT_SL],
+                ),
+                self._entry_with_results(old_date, [history.RESULT_SL]),
+            ]
+        )
+        summary = history.win_rate_summary()
+        self.assertEqual(summary["wins"], 2)
+        self.assertEqual(summary["decided"], 3)
+        self.assertAlmostEqual(summary["win_rate"], 200 / 3)
+        self.assertEqual(summary["floating"], 0)
+
+    def test_win_rate_summary_reports_floating_separately(self):
+        now = history._now_wib()
+        today = now.strftime("%Y-%m-%d")
+        history._save_entries(
+            [
+                self._entry_with_results(today, [history.RESULT_FLOATING]),
+            ]
+        )
+        summary = history.win_rate_summary()
+        self.assertEqual(summary["decided"], 0)
+        self.assertIsNone(summary["win_rate"])
+        self.assertEqual(summary["floating"], 1)
+
+    def test_format_evaluation_shows_win_rate_line(self):
+        history.append_signals(
+            [_signal("BTC", "bitcoin", price=100.0)], session=history.SESSION_PAGI
+        )
+        entry = history.load_last_entry(session=history.SESSION_MALAM)
+        price_map = {"bitcoin": {"current_price": 112.0, "high_24h": 115.0, "low_24h": 99.0}}
+        history.store_results(entry, price_map)
+        text = history.format_evaluation(entry, price_map)
+        self.assertIn("📈 Win rate 7 hari:", text)
+        self.assertIn("(1/1 sinyal)", text)
 
 
 if __name__ == "__main__":

@@ -11,6 +11,7 @@ Alur per eksekusi: quick scan top koin (satu panggilan CoinGecko) → shortlist 
 
 ```
 bot.py                        # Entry point: quick scan → deep MTF scan → evaluasi → kirim
+telegram_listener.py          # Long polling perintah Telegram (/wr, /help) — jalankan manual
 config.py                     # Memuat konfigurasi & kredensial dari .env
 telegram_sender.py            # Kirim pesan ke Telegram (HTTP Bot API)
 data/market.py                # CoinGecko: top koin + sparkline 7d + market_chart (OHLC MTF)
@@ -47,7 +48,7 @@ Dua tahap skoring:
      - `macd` (12/26/9) → `_macd_cross` deteksi bullish/bearish crossover
      - `rsi_divergence` + RSI oversold/overbought (RSI 14)
      - `volume_spike` → deteksi **Whale Spike** (volume 1H vs rata-rata 20 bar, ambang `WHALE_VOLUME_MULT`)
-- **SL/TP berbasis ATR** (`_atr_levels`): SL = entry ∓ `ATR_SL_MULT`×ATR(1H), TP1 = entry ± `ATR_TP1_MULT`×ATR, TP2 = entry ± `ATR_TP2_MULT`×ATR. Fallback persentase bila ATR kosong.
+- **SL/TP berbasis ATR** (`_atr_levels`): SL = entry ∓ `ATR_SL_MULT`×ATR(1H) (default 2.0x), TP1 = entry ± `ATR_TP1_MULT`×ATR, TP2 = entry ± `ATR_TP2_MULT`×ATR. SL juga dipasang **di luar swing low/high terdekat** (`support`/`resistance`) bila lebih aman, dibatasi `MAX_SL_MULT` agar R:R tetap sehat. Fallback persentase bila ATR kosong.
 
 ### 2b. Confluence Checklist (kualitas sinyal)
 
@@ -62,7 +63,7 @@ Setiap sinyal final memuat checklist 4 kategori (selaras dengan arah BUY/SELL):
 
 - Skor akhir = skor quick + (poin bull − poin bear) dari konfluensi MTF.
 - **BUY** jika skor ≥ `BUY_THRESHOLD`, **SELL** jika ≤ `SELL_THRESHOLD`.
-- Sinyal BUY/SELL **dipromosikan hanya jika ≥ `CONFLUENCE_MIN` kategori selaras**; selain itu diturunkan ke NEUTRAL (watchlist).
+- Sinyal BUY/SELL **dipromosikan hanya jika ≥ `CONFLUENCE_MIN` item cek selaras** (default 2) **DAN** minimal `REQUIRE_CONFLUENCE_CORE` cek dari kategori inti (**S&D/S&R atau MACD/RSI**) selaras; selain itu diturunkan ke NEUTRAL (watchlist) dengan catatan alasan. SMC/OB + Whale/Vol saja **tidak cukup** — mencegah sinyal bermodal konfluensi sempit (mis. SMC/OB 2/2 tapi S&D/S&R 0/2 & MACD/RSI 0/2).
 - Confidence: dari rasio cek selaras per kategori (50–95).
 
 ### 2c. Data MTF (data/market.py)
@@ -77,6 +78,8 @@ Setiap sinyal final memuat checklist 4 kategori (selaras dengan arah BUY/SELL):
 
 - Setelah pesan terkirim, `bot.py` memanggil `data.history.append_signals(signals, session)` — satu entri per kunci **(tanggal, sesi)** di `data/history.json` (`{"entries": [{"date": ..., "session": "PAGI"|"MALAM", "signals": [...]}]}`).
 - Sebelum mengirim, `bot.py` memanggil `data.history.load_last_entry()` (entri terakhir yang bukan sesi berjalan) lalu `format_evaluation()` → ditampilkan di **bagian paling atas** pesan.
+- Hasil evaluasi dipersist ke `data/history.json` via `store_results()` (kunci `"result"` per sinyal) sebelum pesan diformat — jangan dihapus jika ingin win rate tetap terhitung.
+- `format_evaluation()` menampilkan baris **win rate rolling 7 hari** (`win_rate_summary()` + `format_win_rate()`): hanya HIT TP1/TP2/SL yang masuk penyebut; FLOATING & sinyal belum dievaluasi ditampilkan terpisah.
 - Evaluasi membandingkan Entry/SL/TP dengan harga terkini / high-low 24j (via `data.market.coin_price_map`; koin yang hilang di-backfill `get_prices_for_ids`).
 - Hasil: **HIT TP2** > **HIT TP1** > **HIT SL** > **FLOATING**.
 - Agar history terseusur antar sesi di GitHub Actions, workflow meng-commit & push `data/history.json` (butuh `permissions: contents: write`).
@@ -121,6 +124,7 @@ Skor quick (dari sparkline + turnover, satu panggilan `markets`):
 ```powershell
 # Dari root project
 venv\Scripts\python.exe bot.py                 # scan + evaluasi + kirim ke Telegram
+venv\Scripts\python.exe telegram_listener.py   # listener /wr & /help (long polling, jalankan terus)
 venv\Scripts\python.exe -m unittest discover -s tests -v   # tes unit (tanpa network)
 ```
 

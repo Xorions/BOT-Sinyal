@@ -28,6 +28,9 @@ SESSION_ORDER = {SESSION_PAGI: 0, SESSION_MALAM: 1}
 DEFAULT_SESSION = SESSION_PAGI
 WIB_OFFSET = timedelta(hours=7)
 
+# Jendela win-rate rolling (hari) yang ditampilkan di pesan evaluasi.
+WIN_RATE_WINDOW_DAYS = 7
+
 RESULT_TP2 = "HIT TP2"
 RESULT_TP1 = "HIT TP1"
 RESULT_SL = "HIT SL"
@@ -211,6 +214,70 @@ def evaluate_entry(
     return evals
 
 
+def store_results(
+    entry: Optional[Dict[str, Any]], price_map: Dict[str, Dict[str, float]]
+) -> None:
+    """Simpan hasil evaluasi sesi sebelumnya ke tiap record di HISTORY_FILE.
+
+    Hasil (HIT TP2/TP1/SL/FLOATING) ditulis ke kunci "result" per sinyal agar
+    metrik win-rate antar hari bisa dihitung tanpa data harga historis.
+    Entri dengan kunci (tanggal, sesi) yang sama diperbarui sesuai urutan record.
+    """
+    if not entry:
+        return
+    evals = evaluate_entry(entry, price_map)
+    key = _entry_key(entry)
+    entries = load_entries()
+    for saved in entries:
+        if _entry_key(saved) == key:
+            for rec, ev in zip(saved.get("signals", []), evals):
+                rec["result"] = ev.result
+            break
+    _save_entries(entries)
+
+
+def win_rate_summary(days: int = WIN_RATE_WINDOW_DAYS) -> Dict[str, Any]:
+    """Win rate sinyal dalam `days` hari terakhir dari hasil evaluasi tersimpan.
+
+    Hanya sinyal yang sudah selesai (HIT TP1/TP2/SL) yang masuk penyebut;
+    FLOATING dan sinyal yang belum dievaluasi dilaporkan terpisah agar angka
+    tidak menyesatkan.
+    """
+    cutoff = (_now_wib() - timedelta(days=days)).strftime("%Y-%m-%d")
+    counts = {RESULT_TP1: 0, RESULT_TP2: 0, RESULT_SL: 0, RESULT_FLOATING: 0}
+    for entry in load_entries():
+        if str(entry.get("date", "")) < cutoff:
+            continue
+        for rec in entry.get("signals", []):
+            result = rec.get("result")
+            if result in counts:
+                counts[result] += 1
+    wins = counts[RESULT_TP1] + counts[RESULT_TP2]
+    decided = wins + counts[RESULT_SL]
+    rate = wins / decided * 100 if decided else None
+    return {
+        "days": days,
+        "wins": wins,
+        "decided": decided,
+        "floating": counts[RESULT_FLOATING],
+        "win_rate": rate,
+    }
+
+
+def format_win_rate(summary: Optional[Dict[str, Any]] = None) -> str:
+    """Baris ringkasan win-rate untuk pesan evaluasi Telegram."""
+    summary = summary or win_rate_summary()
+    if not summary["decided"]:
+        return f"📈 Win rate {summary['days']} hari: belum ada data"
+    line = (
+        f"📈 Win rate {summary['days']} hari: {summary['win_rate']:.0f}% "
+        f"({summary['wins']}/{summary['decided']} sinyal)"
+    )
+    if summary["floating"]:
+        line += f" · ⏳ {summary['floating']} floating"
+    return line
+
+
 def _result_label(ev: Eval) -> str:
     if ev.result == RESULT_FLOATING:
         if ev.price <= 0:
@@ -252,6 +319,7 @@ def format_evaluation(
             f"🎯 HIT TP2: {counts[RESULT_TP2]} · ✅ HIT TP1: {counts[RESULT_TP1]} · "
             f"❌ HIT SL: {counts[RESULT_SL]} · ⏳ FLOATING: {counts[RESULT_FLOATING]}"
         ),
+        format_win_rate(),
     ]
     if not evals:
         lines.append("Tidak ada sinyal BUY/SELL untuk dievaluasi.")
