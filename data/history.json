@@ -9955,7 +9955,8 @@
           "sl": 0.05857262337619098,
           "tp1": 0.07124737662380902,
           "tp2": 0.07441606493571352,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP1"
         },
         {
           "coin_id": "optimism",
@@ -9966,7 +9967,48 @@
           "sl": 0.06469337726976776,
           "tp1": 0.06760062273023223,
           "tp2": 0.06832743409534835,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "session": "MALAM",
+      "saved_at": "2026-12-07T13:59:52+07:00",
+      "signals": [
+        {
+          "coin_id": "venice-token",
+          "symbol": "VVV",
+          "name": "Venice Token",
+          "action": "BUY",
+          "entry": 24.98,
+          "sl": 24.420699656501885,
+          "tp1": 25.539300343498116,
+          "tp2": 25.818950515247174,
+          "confidence": 76
+        },
+        {
+          "coin_id": "memecore",
+          "symbol": "M",
+          "name": "MemeCore",
+          "action": "SELL",
+          "entry": 0.49564,
+          "sl": 0.50495536969924,
+          "tp1": 0.48632463030076,
+          "tp2": 0.48166694545113997,
+          "confidence": 69
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.066636,
+          "sl": 0.0655270918591446,
+          "tp1": 0.0677449081408554,
+          "tp2": 0.0682993622112831,
+          "confidence": 69
         }
       ]
     }
