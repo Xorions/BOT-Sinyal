@@ -10029,7 +10029,37 @@
           "sl": 0.10654807005668064,
           "tp1": 0.10369992994331935,
           "tp2": 0.10298789491497903,
+          "confidence": 69,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "session": "PAGI",
+      "saved_at": "2026-12-09T06:20:18+07:00",
+      "signals": [
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "SELL",
+          "entry": 0.119931,
+          "sl": 0.1214917065039957,
+          "tp1": 0.1183702934960043,
+          "tp2": 0.11758994024400644,
           "confidence": 69
+        },
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "SELL",
+          "entry": 0.02465092,
+          "sl": 0.025223887029144135,
+          "tp1": 0.02419254637668469,
+          "tp2": 0.023963359565027036,
+          "confidence": 63
         }
       ]
     }
