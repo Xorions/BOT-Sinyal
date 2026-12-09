@@ -10048,7 +10048,8 @@
           "sl": 0.1214917065039957,
           "tp1": 0.1183702934960043,
           "tp2": 0.11758994024400644,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "plasma",
@@ -10059,7 +10060,26 @@
           "sl": 0.025223887029144135,
           "tp1": 0.02419254637668469,
           "tp2": 0.023963359565027036,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "session": "MALAM",
+      "saved_at": "2026-12-09T17:23:11+07:00",
+      "signals": [
+        {
+          "coin_id": "lighter",
+          "symbol": "LIT",
+          "name": "Lighter",
+          "action": "SELL",
+          "entry": 1.78,
+          "sl": 1.8207879330150625,
+          "tp1": 1.74736965358795,
+          "tp2": 1.731054480381925,
+          "confidence": 69
         }
       ]
     }
