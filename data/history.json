@@ -10079,7 +10079,37 @@
           "sl": 1.8207879330150625,
           "tp1": 1.74736965358795,
           "tp2": 1.731054480381925,
+          "confidence": 69,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "session": "PAGI",
+      "saved_at": "2026-12-10T09:38:55+07:00",
+      "signals": [
+        {
+          "coin_id": "akash-network",
+          "symbol": "AKT",
+          "name": "Akash Network",
+          "action": "SELL",
+          "entry": 0.40019,
+          "sl": 0.40569417929310025,
+          "tp1": 0.3946858207068997,
+          "tp2": 0.39193373106034957,
           "confidence": 69
+        },
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.100233,
+          "sl": 0.1025245821929386,
+          "tp1": 0.0979414178070614,
+          "tp2": 0.09679562671059211,
+          "confidence": 63
         }
       ]
     }
