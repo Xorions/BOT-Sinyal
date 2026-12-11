@@ -10098,7 +10098,8 @@
           "sl": 0.40569417929310025,
           "tp1": 0.3946858207068997,
           "tp2": 0.39193373106034957,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "ethena",
@@ -10109,7 +10110,37 @@
           "sl": 0.1025245821929386,
           "tp1": 0.0979414178070614,
           "tp2": 0.09679562671059211,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "session": "MALAM",
+      "saved_at": "2026-12-11T12:33:31+07:00",
+      "signals": [
+        {
+          "coin_id": "pieverse",
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "action": "BUY",
+          "entry": 4.5,
+          "sl": 4.387144060937215,
+          "tp1": 4.590284751250228,
+          "tp2": 4.635427126875341,
+          "confidence": 69
+        },
+        {
+          "coin_id": "layerzero",
+          "symbol": "ZRO",
+          "name": "LayerZero",
+          "action": "SELL",
+          "entry": 0.649406,
+          "sl": 0.6652392442817279,
+          "tp1": 0.6367394045746179,
+          "tp2": 0.6304061068619267,
+          "confidence": 69
         }
       ]
     }
