@@ -10160,7 +10160,8 @@
           "sl": 0.12615713763893302,
           "tp1": 0.13889086236106699,
           "tp2": 0.14207429354160048,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "sentient",
@@ -10171,6 +10172,36 @@
           "sl": 0.02532836889518698,
           "tp1": 0.026384351104813016,
           "tp2": 0.026648346657219525,
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "session": "PAGI",
+      "saved_at": "2026-12-13T11:03:54+07:00",
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "SELL",
+          "entry": 0.03633958,
+          "sl": 0.037079017094706374,
+          "tp1": 0.03560014290529363,
+          "tp2": 0.035230424357940444,
+          "confidence": 76
+        },
+        {
+          "coin_id": "litecoin",
+          "symbol": "LTC",
+          "name": "Litecoin",
+          "action": "BUY",
+          "entry": 39.89,
+          "sl": 39.41738523085096,
+          "tp1": 40.36261476914904,
+          "tp2": 40.598922153723564,
           "confidence": 63
         }
       ]
