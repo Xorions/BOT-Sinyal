@@ -10191,7 +10191,8 @@
           "sl": 0.037079017094706374,
           "tp1": 0.03560014290529363,
           "tp2": 0.035230424357940444,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT SL"
         },
         {
           "coin_id": "litecoin",
@@ -10202,7 +10203,37 @@
           "sl": 39.41738523085096,
           "tp1": 40.36261476914904,
           "tp2": 40.598922153723564,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "session": "PAGI",
+      "saved_at": "2026-12-14T10:31:38+07:00",
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.04008158,
+          "sl": 0.03920349308321964,
+          "tp1": 0.04095966691678036,
+          "tp2": 0.04139871037517054,
+          "confidence": 69
+        },
+        {
+          "coin_id": "polkadot",
+          "symbol": "DOT",
+          "name": "Polkadot",
+          "action": "BUY",
+          "entry": 0.567219,
+          "sl": 0.5606088342740871,
+          "tp1": 0.5725071325807303,
+          "tp2": 0.5751511988710954,
+          "confidence": 69
         }
       ]
     }
