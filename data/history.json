@@ -10253,6 +10253,47 @@
           "sl": 0.0007669512205087564,
           "tp1": 0.0008105687794912436,
           "tp2": 0.0008214731692368654,
+          "confidence": 76,
+          "result": "HIT TP1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "session": "MALAM",
+      "saved_at": "2026-12-16T12:44:42+07:00",
+      "signals": [
+        {
+          "coin_id": "kaia",
+          "symbol": "KAIA",
+          "name": "Kaia",
+          "action": "BUY",
+          "entry": 0.02860285,
+          "sl": 0.027914763659426977,
+          "tp1": 0.02929093634057302,
+          "tp2": 0.02963497951085953,
+          "confidence": 69
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "BUY",
+          "entry": 0.817248,
+          "sl": 0.8004402683986436,
+          "tp1": 0.8340557316013564,
+          "tp2": 0.8424595974020346,
+          "confidence": 76
+        },
+        {
+          "coin_id": "pepe",
+          "symbol": "PEPE",
+          "name": "Pepe",
+          "action": "BUY",
+          "entry": 3.54e-06,
+          "sl": 3.4969230823658344e-06,
+          "tp1": 3.5830769176341656e-06,
+          "tp2": 3.6046153764512484e-06,
           "confidence": 76
         }
       ]
