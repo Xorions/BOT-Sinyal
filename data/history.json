@@ -10315,7 +10315,8 @@
           "sl": 0.024387804499890506,
           "tp1": 0.023160915500109496,
           "tp2": 0.022854193250164242,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT SL"
         },
         {
           "coin_id": "optimism",
@@ -10326,7 +10327,8 @@
           "sl": 0.061288385929905216,
           "tp1": 0.06383161407009479,
           "tp2": 0.06446742110514218,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT SL"
         },
         {
           "coin_id": "conflux-token",
@@ -10337,7 +10339,37 @@
           "sl": 0.03106468424183962,
           "tp1": 0.03307867575816038,
           "tp2": 0.033582173637240566,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "session": "MALAM",
+      "saved_at": "2026-12-17T12:07:14+07:00",
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "SELL",
+          "entry": 0.03810852,
+          "sl": 0.039005383410391045,
+          "tp1": 0.037211656589608955,
+          "tp2": 0.03676322488441343,
+          "confidence": 69
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "BUY",
+          "entry": 0.823635,
+          "sl": 0.8076596355685901,
+          "tp1": 0.8396103644314099,
+          "tp2": 0.8475980466471149,
+          "confidence": 82
         }
       ]
     }
