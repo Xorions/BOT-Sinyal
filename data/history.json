@@ -10358,7 +10358,8 @@
           "sl": 0.039005383410391045,
           "tp1": 0.037211656589608955,
           "tp2": 0.03676322488441343,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL"
         },
         {
           "coin_id": "official-trump",
@@ -10369,7 +10370,59 @@
           "sl": 0.8076596355685901,
           "tp1": 0.8396103644314099,
           "tp2": 0.8475980466471149,
+          "confidence": 82,
+          "result": "HIT TP1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "session": "PAGI",
+      "saved_at": "2026-12-18T00:51:07+07:00",
+      "signals": [
+        {
+          "coin_id": "pons",
+          "symbol": "PONS",
+          "name": "Pons",
+          "action": "BUY",
+          "entry": 0.146257,
+          "sl": 0.1418121474857773,
+          "tp1": 0.1507018525142227,
+          "tp2": 0.15292427877133405,
+          "confidence": 76
+        },
+        {
+          "coin_id": "filecoin",
+          "symbol": "FIL",
+          "name": "Filecoin",
+          "action": "BUY",
+          "entry": 0.47091,
+          "sl": 0.45903460479292335,
+          "tp1": 0.48278539520707664,
+          "tp2": 0.48872309281061493,
           "confidence": 82
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "BUY",
+          "entry": 0.812706,
+          "sl": 0.7998902480286005,
+          "tp1": 0.8255217519713995,
+          "tp2": 0.8319296279570993,
+          "confidence": 69
+        },
+        {
+          "coin_id": "pepe",
+          "symbol": "PEPE",
+          "name": "Pepe",
+          "action": "BUY",
+          "entry": 3.87e-06,
+          "sl": 3.7707834507106677e-06,
+          "tp1": 3.966236211748139e-06,
+          "tp2": 4.014354317622208e-06,
+          "confidence": 63
         }
       ]
     }
