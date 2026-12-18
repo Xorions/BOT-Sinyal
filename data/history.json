@@ -10389,7 +10389,8 @@
           "sl": 132.5205786208702,
           "tp1": 135.83942137912982,
           "tp2": 136.66913206869472,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "pieverse",
@@ -10400,6 +10401,69 @@
           "sl": 4.064331513468762,
           "tp1": 3.8156684865312376,
           "tp2": 3.753502729796857,
+          "confidence": 69,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "session": "PAGI",
+      "saved_at": "2026-12-19T00:31:40+07:00",
+      "signals": [
+        {
+          "coin_id": "monad",
+          "symbol": "MON",
+          "name": "Monad",
+          "action": "BUY",
+          "entry": 0.00877783,
+          "sl": 0.008537559146793562,
+          "tp1": 0.009018100853206439,
+          "tp2": 0.009138236279809659,
+          "confidence": 76
+        },
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00267847,
+          "sl": 0.002637833162437559,
+          "tp1": 0.0027109794700499526,
+          "tp2": 0.002727234205074929,
+          "confidence": 69
+        },
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "SELL",
+          "entry": 0.113455,
+          "sl": 0.11475470003788885,
+          "tp1": 0.11215529996211115,
+          "tp2": 0.11150544994316675,
+          "confidence": 63
+        },
+        {
+          "coin_id": "mantle",
+          "symbol": "MNT",
+          "name": "Mantle",
+          "action": "SELL",
+          "entry": 0.196137,
+          "sl": 0.20049369394320088,
+          "tp1": 0.19178030605679913,
+          "tp2": 0.18960195908519867,
+          "confidence": 63
+        },
+        {
+          "coin_id": "sky",
+          "symbol": "SKY",
+          "name": "Sky",
+          "action": "BUY",
+          "entry": 0.04682205,
+          "sl": 0.04599294015569384,
+          "tp1": 0.04765115984430615,
+          "tp2": 0.048065714766459225,
           "confidence": 69
         }
       ]
