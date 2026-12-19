@@ -10409,61 +10409,28 @@
     {
       "date": "2026-12-19",
       "session": "PAGI",
-      "saved_at": "2026-12-19T00:31:40+07:00",
+      "saved_at": "2026-12-19T11:27:40+07:00",
       "signals": [
         {
-          "coin_id": "monad",
-          "symbol": "MON",
-          "name": "Monad",
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
           "action": "BUY",
-          "entry": 0.00877783,
-          "sl": 0.008537559146793562,
-          "tp1": 0.009018100853206439,
-          "tp2": 0.009138236279809659,
-          "confidence": 76
-        },
-        {
-          "coin_id": "pump-fun",
-          "symbol": "PUMP",
-          "name": "Pump.fun",
-          "action": "BUY",
-          "entry": 0.00267847,
-          "sl": 0.002637833162437559,
-          "tp1": 0.0027109794700499526,
-          "tp2": 0.002727234205074929,
-          "confidence": 69
-        },
-        {
-          "coin_id": "dogwifcoin",
-          "symbol": "WIF",
-          "name": "dogwifhat",
-          "action": "SELL",
-          "entry": 0.113455,
-          "sl": 0.11475470003788885,
-          "tp1": 0.11215529996211115,
-          "tp2": 0.11150544994316675,
+          "entry": 0.254335,
+          "sl": 0.24660963398721392,
+          "tp1": 0.26051529281022884,
+          "tp2": 0.26360543921534324,
           "confidence": 63
         },
         {
-          "coin_id": "mantle",
-          "symbol": "MNT",
-          "name": "Mantle",
-          "action": "SELL",
-          "entry": 0.196137,
-          "sl": 0.20049369394320088,
-          "tp1": 0.19178030605679913,
-          "tp2": 0.18960195908519867,
-          "confidence": 63
-        },
-        {
-          "coin_id": "sky",
-          "symbol": "SKY",
-          "name": "Sky",
+          "coin_id": "floki",
+          "symbol": "FLOKI",
+          "name": "FLOKI",
           "action": "BUY",
-          "entry": 0.04682205,
-          "sl": 0.04599294015569384,
-          "tp1": 0.04765115984430615,
-          "tp2": 0.048065714766459225,
+          "entry": 1.605e-05,
+          "sl": 1.5762046771679838e-05,
+          "tp1": 1.6337953228320163e-05,
+          "tp2": 1.6481929842480245e-05,
           "confidence": 69
         }
       ]
