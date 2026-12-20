@@ -10482,7 +10482,8 @@
           "sl": 0.25311540896168105,
           "tp1": 0.239972591038319,
           "tp2": 0.23668688655747847,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP1"
         },
         {
           "coin_id": "arweave",
@@ -10493,7 +10494,37 @@
           "sl": 2.13495262697649,
           "tp1": 2.20504737302351,
           "tp2": 2.222571059535265,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "session": "MALAM",
+      "saved_at": "2026-12-21T00:02:30+07:00",
+      "signals": [
+        {
+          "coin_id": "algorand",
+          "symbol": "ALGO",
+          "name": "Algorand",
+          "action": "BUY",
+          "entry": 0.108549,
+          "sl": 0.10615562008802445,
+          "tp1": 0.1107328923846394,
+          "tp2": 0.1118248385769591,
+          "confidence": 69
+        },
+        {
+          "coin_id": "vechain",
+          "symbol": "VET",
+          "name": "VeChain",
+          "action": "BUY",
+          "entry": 0.00466717,
+          "sl": 0.00452979644055319,
+          "tp1": 0.00480454355944681,
+          "tp2": 0.004873230339170215,
+          "confidence": 76
         }
       ]
     }
