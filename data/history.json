@@ -10451,7 +10451,8 @@
           "sl": 0.04480143652696353,
           "tp1": 0.04670222347303647,
           "tp2": 0.04717742020955471,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "gnosis",
@@ -10462,7 +10463,37 @@
           "sl": 78.01886067748084,
           "tp1": 83.92113932251915,
           "tp2": 85.39670898377874,
-          "confidence": 82
+          "confidence": 82,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "session": "PAGI",
+      "saved_at": "2026-12-20T11:12:10+07:00",
+      "signals": [
+        {
+          "coin_id": "sosovalue",
+          "symbol": "SOSO",
+          "name": "SoSoValue",
+          "action": "SELL",
+          "entry": 0.246544,
+          "sl": 0.25311540896168105,
+          "tp1": 0.239972591038319,
+          "tp2": 0.23668688655747847,
+          "confidence": 63
+        },
+        {
+          "coin_id": "arweave",
+          "symbol": "AR",
+          "name": "Arweave",
+          "action": "BUY",
+          "entry": 2.17,
+          "sl": 2.13495262697649,
+          "tp1": 2.20504737302351,
+          "tp2": 2.222571059535265,
+          "confidence": 63
         }
       ]
     }
