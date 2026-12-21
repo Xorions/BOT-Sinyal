@@ -10513,7 +10513,8 @@
           "sl": 0.10615562008802445,
           "tp1": 0.1107328923846394,
           "tp2": 0.1118248385769591,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "vechain",
@@ -10524,7 +10525,48 @@
           "sl": 0.00452979644055319,
           "tp1": 0.00480454355944681,
           "tp2": 0.004873230339170215,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "session": "PAGI",
+      "saved_at": "2026-12-21T11:42:37+07:00",
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.056096,
+          "sl": 0.05420871146581322,
+          "tp1": 0.05760583082734942,
+          "tp2": 0.05836074624102413,
+          "confidence": 82
+        },
+        {
+          "coin_id": "kite-2",
+          "symbol": "KITE",
+          "name": "Kite",
+          "action": "SELL",
+          "entry": 0.061957,
+          "sl": 0.06294089205871006,
+          "tp1": 0.06097310794128993,
+          "tp2": 0.060481161911934894,
+          "confidence": 69
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "SELL",
+          "entry": 0.060627,
+          "sl": 0.0615039975818421,
+          "tp1": 0.0597500024181579,
+          "tp2": 0.05931150362723685,
+          "confidence": 63
         }
       ]
     }
