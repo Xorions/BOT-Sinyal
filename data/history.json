@@ -10526,7 +10526,7 @@
           "tp1": 0.00480454355944681,
           "tp2": 0.004873230339170215,
           "confidence": 76,
-          "result": "HIT TP2"
+          "result": "HIT SL"
         }
       ]
     },
@@ -10567,6 +10567,46 @@
           "tp1": 0.0597500024181579,
           "tp2": 0.05931150362723685,
           "confidence": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "session": "PAGI",
+      "saved_at": "2026-12-22T03:58:08+07:00",
+      "signals": [
+        {
+          "coin_id": "origintrail",
+          "symbol": "TRAC",
+          "name": "OriginTrail",
+          "action": "SELL",
+          "entry": 0.196552,
+          "sl": 0.20120740231276768,
+          "tp1": 0.192372509403785,
+          "tp2": 0.1902827641056775,
+          "confidence": 69
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "SELL",
+          "entry": 0.729301,
+          "sl": 0.737871197026199,
+          "tp1": 0.720730802973801,
+          "tp2": 0.7164457044607014,
+          "confidence": 69
+        },
+        {
+          "coin_id": "injective-protocol",
+          "symbol": "INJ",
+          "name": "Injective",
+          "action": "SELL",
+          "entry": 4.82,
+          "sl": 4.888280253101012,
+          "tp1": 4.7517197468989885,
+          "tp2": 4.717579620348483,
+          "confidence": 69
         }
       ]
     }
