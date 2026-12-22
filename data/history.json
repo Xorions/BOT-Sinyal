@@ -10627,7 +10627,8 @@
           "sl": 0.5559911960536718,
           "tp1": 0.5430028039463283,
           "tp2": 0.5397557059194925,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT SL"
         },
         {
           "coin_id": "axie-infinity",
@@ -10638,7 +10639,8 @@
           "sl": 0.5032245753375504,
           "tp1": 0.49402742466244964,
           "tp2": 0.4917281369936745,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT SL"
         },
         {
           "coin_id": "pons",
@@ -10649,7 +10651,8 @@
           "sl": 0.13915170490658188,
           "tp1": 0.13223029509341813,
           "tp2": 0.13049994264012718,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "memecore",
@@ -10660,7 +10663,8 @@
           "sl": 0.5490141204248599,
           "tp1": 0.53454787957514,
           "tp2": 0.5309313193627101,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "bitway",
@@ -10671,6 +10675,58 @@
           "sl": 1.5570666444336996,
           "tp1": 1.3229333555663003,
           "tp2": 1.2644000333494503,
+          "confidence": 69,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "session": "PAGI",
+      "saved_at": "2026-12-23T01:59:15+07:00",
+      "signals": [
+        {
+          "coin_id": "hash-2",
+          "symbol": "HASH",
+          "name": "Provenance Blockchain",
+          "action": "SELL",
+          "entry": 0.0056835,
+          "sl": 0.005911272703204648,
+          "tp1": 0.005455727296795353,
+          "tp2": 0.0053418409451930285,
+          "confidence": 69
+        },
+        {
+          "coin_id": "skyai",
+          "symbol": "SKYAI",
+          "name": "SkyAI",
+          "action": "BUY",
+          "entry": 0.110414,
+          "sl": 0.10152382542122555,
+          "tp1": 0.11930417457877444,
+          "tp2": 0.12374926186816167,
+          "confidence": 76
+        },
+        {
+          "coin_id": "near",
+          "symbol": "NEAR",
+          "name": "NEAR Protocol",
+          "action": "SELL",
+          "entry": 2.06,
+          "sl": 2.0998430266564214,
+          "tp1": 2.028125578674863,
+          "tp2": 2.012188368012294,
+          "confidence": 76
+        },
+        {
+          "coin_id": "arbitrum",
+          "symbol": "ARB",
+          "name": "Arbitrum",
+          "action": "SELL",
+          "entry": 0.100199,
+          "sl": 0.10135718841961452,
+          "tp1": 0.09904081158038547,
+          "tp2": 0.09846171737057821,
           "confidence": 69
         }
       ]
