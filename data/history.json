@@ -10584,7 +10584,8 @@
           "sl": 0.20120740231276768,
           "tp1": 0.192372509403785,
           "tp2": 0.1902827641056775,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL"
         },
         {
           "coin_id": "official-trump",
@@ -10595,7 +10596,8 @@
           "sl": 0.737871197026199,
           "tp1": 0.720730802973801,
           "tp2": 0.7164457044607014,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP1"
         },
         {
           "coin_id": "injective-protocol",
@@ -10606,6 +10608,69 @@
           "sl": 4.888280253101012,
           "tp1": 4.7517197468989885,
           "tp2": 4.717579620348483,
+          "confidence": 69,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "session": "MALAM",
+      "saved_at": "2026-12-22T12:59:25+07:00",
+      "signals": [
+        {
+          "coin_id": "sui",
+          "symbol": "SUI",
+          "name": "Sui",
+          "action": "SELL",
+          "entry": 0.549497,
+          "sl": 0.5559911960536718,
+          "tp1": 0.5430028039463283,
+          "tp2": 0.5397557059194925,
+          "confidence": 76
+        },
+        {
+          "coin_id": "axie-infinity",
+          "symbol": "AXS",
+          "name": "Axie Infinity",
+          "action": "SELL",
+          "entry": 0.498626,
+          "sl": 0.5032245753375504,
+          "tp1": 0.49402742466244964,
+          "tp2": 0.4917281369936745,
+          "confidence": 76
+        },
+        {
+          "coin_id": "pons",
+          "symbol": "PONS",
+          "name": "Pons",
+          "action": "SELL",
+          "entry": 0.135691,
+          "sl": 0.13915170490658188,
+          "tp1": 0.13223029509341813,
+          "tp2": 0.13049994264012718,
+          "confidence": 76
+        },
+        {
+          "coin_id": "memecore",
+          "symbol": "M",
+          "name": "MemeCore",
+          "action": "SELL",
+          "entry": 0.541781,
+          "sl": 0.5490141204248599,
+          "tp1": 0.53454787957514,
+          "tp2": 0.5309313193627101,
+          "confidence": 69
+        },
+        {
+          "coin_id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "action": "SELL",
+          "entry": 1.44,
+          "sl": 1.5570666444336996,
+          "tp1": 1.3229333555663003,
+          "tp2": 1.2644000333494503,
           "confidence": 69
         }
       ]
