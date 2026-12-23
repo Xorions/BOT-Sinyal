@@ -10749,7 +10749,8 @@
           "sl": 0.4500681216394844,
           "tp1": 0.46315187836051563,
           "tp2": 0.46642281754077347,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "zcash",
@@ -10760,7 +10761,8 @@
           "sl": 681.4154432799173,
           "tp1": 745.7645567200827,
           "tp2": 761.851835080124,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "official-trump",
@@ -10771,7 +10773,59 @@
           "sl": 0.7400213366762572,
           "tp1": 0.7609706633237429,
           "tp2": 0.7662079949856143,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "session": "PAGI",
+      "saved_at": "2026-12-24T01:49:55+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "BUY",
+          "entry": 0.131154,
+          "sl": 0.12706048974928186,
+          "tp1": 0.13442880820057448,
+          "tp2": 0.13606621230086174,
+          "confidence": 76
+        },
+        {
+          "coin_id": "worldcoin-wld",
+          "symbol": "WLD",
+          "name": "Worldcoin",
+          "action": "BUY",
+          "entry": 0.257872,
+          "sl": 0.2510793574837075,
+          "tp1": 0.26466464251629246,
+          "tp2": 0.2680609637744387,
+          "confidence": 69
+        },
+        {
+          "coin_id": "arbitrum",
+          "symbol": "ARB",
+          "name": "Arbitrum",
+          "action": "BUY",
+          "entry": 0.108308,
+          "sl": 0.10629731915109597,
+          "tp1": 0.11031868084890403,
+          "tp2": 0.11132402127335604,
+          "confidence": 82
+        },
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "BUY",
+          "entry": 4.4,
+          "sl": 4.335608063154952,
+          "tp1": 4.464391936845049,
+          "tp2": 4.496587905267574,
+          "confidence": 69
         }
       ]
     }
