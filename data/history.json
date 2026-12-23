@@ -10694,7 +10694,8 @@
           "sl": 0.005911272703204648,
           "tp1": 0.005455727296795353,
           "tp2": 0.0053418409451930285,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL"
         },
         {
           "coin_id": "skyai",
@@ -10705,7 +10706,8 @@
           "sl": 0.10152382542122555,
           "tp1": 0.11930417457877444,
           "tp2": 0.12374926186816167,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "near",
@@ -10716,7 +10718,8 @@
           "sl": 2.0998430266564214,
           "tp1": 2.028125578674863,
           "tp2": 2.012188368012294,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT SL"
         },
         {
           "coin_id": "arbitrum",
@@ -10727,7 +10730,48 @@
           "sl": 0.10135718841961452,
           "tp1": 0.09904081158038547,
           "tp2": 0.09846171737057821,
+          "confidence": 69,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "session": "MALAM",
+      "saved_at": "2026-12-23T12:19:28+07:00",
+      "signals": [
+        {
+          "coin_id": "thorchain",
+          "symbol": "RUNE",
+          "name": "THORChain",
+          "action": "BUY",
+          "entry": 0.45661,
+          "sl": 0.4500681216394844,
+          "tp1": 0.46315187836051563,
+          "tp2": 0.46642281754077347,
+          "confidence": 63
+        },
+        {
+          "coin_id": "zcash",
+          "symbol": "ZEC",
+          "name": "Zcash",
+          "action": "BUY",
+          "entry": 713.59,
+          "sl": 681.4154432799173,
+          "tp1": 745.7645567200827,
+          "tp2": 761.851835080124,
           "confidence": 69
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "BUY",
+          "entry": 0.750496,
+          "sl": 0.7400213366762572,
+          "tp1": 0.7609706633237429,
+          "tp2": 0.7662079949856143,
+          "confidence": 63
         }
       ]
     }
