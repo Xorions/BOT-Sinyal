@@ -10792,7 +10792,8 @@
           "sl": 0.12706048974928186,
           "tp1": 0.13442880820057448,
           "tp2": 0.13606621230086174,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT SL"
         },
         {
           "coin_id": "worldcoin-wld",
@@ -10803,7 +10804,8 @@
           "sl": 0.2510793574837075,
           "tp1": 0.26466464251629246,
           "tp2": 0.2680609637744387,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP1"
         },
         {
           "coin_id": "arbitrum",
@@ -10814,7 +10816,8 @@
           "sl": 0.10629731915109597,
           "tp1": 0.11031868084890403,
           "tp2": 0.11132402127335604,
-          "confidence": 82
+          "confidence": 82,
+          "result": "HIT SL"
         },
         {
           "coin_id": "uniswap",
@@ -10825,7 +10828,26 @@
           "sl": 4.335608063154952,
           "tp1": 4.464391936845049,
           "tp2": 4.496587905267574,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "session": "MALAM",
+      "saved_at": "2026-12-24T12:24:02+07:00",
+      "signals": [
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00277024,
+          "sl": 0.002710974057306854,
+          "tp1": 0.0028295059426931466,
+          "tp2": 0.00285913891403972,
+          "confidence": 63
         }
       ]
     }
