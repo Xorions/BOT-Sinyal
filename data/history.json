@@ -10847,6 +10847,47 @@
           "sl": 0.002710974057306854,
           "tp1": 0.0028295059426931466,
           "tp2": 0.00285913891403972,
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "session": "PAGI",
+      "saved_at": "2026-12-25T01:29:31+07:00",
+      "signals": [
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "BUY",
+          "entry": 0.114109,
+          "sl": 0.11169553642136319,
+          "tp1": 0.11652246357863681,
+          "tp2": 0.11772919536795522,
+          "confidence": 69
+        },
+        {
+          "coin_id": "monero",
+          "symbol": "XMR",
+          "name": "Monero",
+          "action": "BUY",
+          "entry": 390.64,
+          "sl": 384.5773691212882,
+          "tp1": 396.7026308787118,
+          "tp2": 399.73394631806764,
+          "confidence": 69
+        },
+        {
+          "coin_id": "quack-ai",
+          "symbol": "Q",
+          "name": "Quack AI",
+          "action": "SELL",
+          "entry": 0.02524389,
+          "sl": 0.026355255497560872,
+          "tp1": 0.02413252450243913,
+          "tp2": 0.023576841753658692,
           "confidence": 63
         }
       ]
