@@ -10913,6 +10913,35 @@
           "result": "HIT SL"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "session": "MALAM",
+      "saved_at": "2026-12-26T12:04:56+07:00",
+      "signals": [
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "SELL",
+          "entry": 0.0244215,
+          "sl": 0.024773644947136887,
+          "tp1": 0.02406935505286311,
+          "tp2": 0.023893282579294666,
+          "confidence": 69
+        },
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.127877,
+          "sl": 0.12982048559812392,
+          "tp1": 0.12593351440187606,
+          "tp2": 0.12496177160281409,
+          "confidence": 63
+        }
+      ]
     }
   ]
 }
