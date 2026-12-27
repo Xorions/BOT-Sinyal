@@ -10959,7 +10959,8 @@
           "sl": 0.06074473251659884,
           "tp1": 0.06267326748340116,
           "tp2": 0.06315540122510173,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "pieverse",
@@ -10970,7 +10971,8 @@
           "sl": 4.4487918957493235,
           "tp1": 4.6312081042506765,
           "tp2": 4.676812156376014,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "bittensor",
@@ -10981,6 +10983,58 @@
           "sl": 177.33924325786532,
           "tp1": 183.8807567421347,
           "tp2": 185.51613511320204,
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "session": "PAGI",
+      "saved_at": "2026-12-28T00:55:28+07:00",
+      "signals": [
+        {
+          "coin_id": "pump-fun",
+          "symbol": "PUMP",
+          "name": "Pump.fun",
+          "action": "BUY",
+          "entry": 0.00341746,
+          "sl": 0.0033353173241316113,
+          "tp1": 0.0034831741406947114,
+          "tp2": 0.003516031211042067,
+          "confidence": 76
+        },
+        {
+          "coin_id": "bitway",
+          "symbol": "BTW",
+          "name": "Bitway",
+          "action": "SELL",
+          "entry": 0.618728,
+          "sl": 0.6551894695323319,
+          "tp1": 0.5895588243741343,
+          "tp2": 0.5749742365612016,
+          "confidence": 76
+        },
+        {
+          "coin_id": "ape-and-pepe",
+          "symbol": "APEPE",
+          "name": "Ape and Pepe",
+          "action": "SELL",
+          "entry": 1.62e-06,
+          "sl": 1.6447205579922072e-06,
+          "tp1": 1.5952794420077927e-06,
+          "tp2": 1.5829191630116891e-06,
+          "confidence": 69
+        },
+        {
+          "coin_id": "bittensor",
+          "symbol": "TAO",
+          "name": "Bittensor",
+          "action": "BUY",
+          "entry": 185.57,
+          "sl": 183.24594882754064,
+          "tp1": 187.89405117245934,
+          "tp2": 189.056076758689,
           "confidence": 63
         }
       ]
