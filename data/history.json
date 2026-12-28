@@ -11057,7 +11057,48 @@
           "sl": 0.09795030110009198,
           "tp1": 0.09329769889990802,
           "tp2": 0.09213454834986202,
+          "confidence": 69,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "session": "PAGI",
+      "saved_at": "2026-12-29T05:11:08+07:00",
+      "signals": [
+        {
+          "coin_id": "jito-governance-token",
+          "symbol": "JTO",
+          "name": "Jito",
+          "action": "BUY",
+          "entry": 0.165408,
+          "sl": 0.16332118943843876,
+          "tp1": 0.16749481056156124,
+          "tp2": 0.16853821584234185,
           "confidence": 69
+        },
+        {
+          "coin_id": "chain-2",
+          "symbol": "XCN",
+          "name": "Onyxcoin",
+          "action": "BUY",
+          "entry": 0.00271626,
+          "sl": 0.002670006487178769,
+          "tp1": 0.0027625135128212307,
+          "tp2": 0.002785640269231846,
+          "confidence": 69
+        },
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "SELL",
+          "entry": 0.02303586,
+          "sl": 0.02325760487186883,
+          "tp1": 0.022814115128131168,
+          "tp2": 0.022703242692196753,
+          "confidence": 63
         }
       ]
     }
