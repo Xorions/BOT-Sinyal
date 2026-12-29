@@ -11119,7 +11119,8 @@
           "sl": 0.005936924505537175,
           "tp1": 0.005598115494462825,
           "tp2": 0.0055134132416942375,
-          "confidence": 76
+          "confidence": 76,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "uniswap",
@@ -11130,7 +11131,48 @@
           "sl": 4.6321767977485875,
           "tp1": 4.807823202251412,
           "tp2": 4.851734803377119,
+          "confidence": 69,
+          "result": "HIT TP1"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "session": "PAGI",
+      "saved_at": "2026-12-30T02:45:51+07:00",
+      "signals": [
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "name": "Official Trump",
+          "action": "BUY",
+          "entry": 0.758636,
+          "sl": 0.750389937823195,
+          "tp1": 0.766882062176805,
+          "tp2": 0.7710050932652075,
+          "confidence": 63
+        },
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "BUY",
+          "entry": 0.112349,
+          "sl": 0.1109728881509745,
+          "tp1": 0.1137251118490255,
+          "tp2": 0.11441316777353827,
           "confidence": 69
+        },
+        {
+          "coin_id": "jito-governance-token",
+          "symbol": "JTO",
+          "name": "Jito",
+          "action": "BUY",
+          "entry": 0.17036,
+          "sl": 0.16775688869153202,
+          "tp1": 0.172963111308468,
+          "tp2": 0.174264666962702,
+          "confidence": 63
         }
       ]
     }
