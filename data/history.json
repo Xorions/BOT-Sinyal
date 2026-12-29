@@ -11076,7 +11076,8 @@
           "sl": 0.16332118943843876,
           "tp1": 0.16749481056156124,
           "tp2": 0.16853821584234185,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "chain-2",
@@ -11087,7 +11088,8 @@
           "sl": 0.002670006487178769,
           "tp1": 0.0027625135128212307,
           "tp2": 0.002785640269231846,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "plasma",
@@ -11098,7 +11100,37 @@
           "sl": 0.02325760487186883,
           "tp1": 0.022814115128131168,
           "tp2": 0.022703242692196753,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "session": "MALAM",
+      "saved_at": "2026-12-29T13:25:47+07:00",
+      "signals": [
+        {
+          "coin_id": "hash-2",
+          "symbol": "HASH",
+          "name": "Provenance Blockchain",
+          "action": "SELL",
+          "entry": 0.00576752,
+          "sl": 0.005936924505537175,
+          "tp1": 0.005598115494462825,
+          "tp2": 0.0055134132416942375,
+          "confidence": 76
+        },
+        {
+          "coin_id": "uniswap",
+          "symbol": "UNI",
+          "name": "Uniswap",
+          "action": "BUY",
+          "entry": 4.72,
+          "sl": 4.6321767977485875,
+          "tp1": 4.807823202251412,
+          "tp2": 4.851734803377119,
+          "confidence": 69
         }
       ]
     }
