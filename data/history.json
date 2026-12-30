@@ -11150,7 +11150,8 @@
           "sl": 0.750389937823195,
           "tp1": 0.766882062176805,
           "tp2": 0.7710050932652075,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP1"
         },
         {
           "coin_id": "dogwifcoin",
@@ -11161,7 +11162,8 @@
           "sl": 0.1109728881509745,
           "tp1": 0.1137251118490255,
           "tp2": 0.11441316777353827,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "jito-governance-token",
@@ -11172,7 +11174,37 @@
           "sl": 0.16775688869153202,
           "tp1": 0.172963111308468,
           "tp2": 0.174264666962702,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "session": "MALAM",
+      "saved_at": "2026-12-30T12:33:19+07:00",
+      "signals": [
+        {
+          "coin_id": "bianrensheng",
+          "symbol": "币安人生",
+          "name": "币安人生 (BinanceLife)",
+          "action": "BUY",
+          "entry": 0.615872,
+          "sl": 0.6012216664013552,
+          "tp1": 0.6275922668789158,
+          "tp2": 0.6334524003183737,
+          "confidence": 82
+        },
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "WIF",
+          "name": "dogwifhat",
+          "action": "BUY",
+          "entry": 0.121915,
+          "sl": 0.11930235060594664,
+          "tp1": 0.12452764939405335,
+          "tp2": 0.12583397409108002,
+          "confidence": 76
         }
       ]
     }
