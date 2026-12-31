@@ -11209,6 +11209,35 @@
           "result": "HIT SL"
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "session": "MALAM",
+      "saved_at": "2026-12-31T12:35:13+07:00",
+      "signals": [
+        {
+          "coin_id": "algorand",
+          "symbol": "ALGO",
+          "name": "Algorand",
+          "action": "BUY",
+          "entry": 0.121389,
+          "sl": 0.11850250569269664,
+          "tp1": 0.12427549430730335,
+          "tp2": 0.12571874146095502,
+          "confidence": 69
+        },
+        {
+          "coin_id": "ape-and-pepe",
+          "symbol": "APEPE",
+          "name": "Ape and Pepe",
+          "action": "SELL",
+          "entry": 1.45e-06,
+          "sl": 1.4708433998555532e-06,
+          "tp1": 1.429156600144447e-06,
+          "tp2": 1.4187349002166702e-06,
+          "confidence": 76
+        }
+      ]
     }
   ]
 }
