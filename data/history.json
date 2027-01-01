@@ -11240,6 +11240,24 @@
           "result": "HIT TP2"
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "session": "MALAM",
+      "saved_at": "2027-01-01T12:56:59+07:00",
+      "signals": [
+        {
+          "coin_id": "ethena",
+          "symbol": "ENA",
+          "name": "Ethena",
+          "action": "SELL",
+          "entry": 0.120228,
+          "sl": 0.122063315482381,
+          "tp1": 0.118392684517619,
+          "tp2": 0.11747502677642851,
+          "confidence": 69
+        }
+      ]
     }
   ]
 }
