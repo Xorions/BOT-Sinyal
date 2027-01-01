@@ -11255,7 +11255,48 @@
           "sl": 0.122063315482381,
           "tp1": 0.118392684517619,
           "tp2": 0.11747502677642851,
+          "confidence": 69,
+          "result": "HIT SL"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "session": "PAGI",
+      "saved_at": "2027-01-02T02:37:33+07:00",
+      "signals": [
+        {
+          "coin_id": "starknet",
+          "symbol": "STRK",
+          "name": "Starknet",
+          "action": "BUY",
+          "entry": 0.079032,
+          "sl": 0.07600062159938682,
+          "tp1": 0.08206337840061319,
+          "tp2": 0.08357906760091979,
+          "confidence": 63
+        },
+        {
+          "coin_id": "pieverse",
+          "symbol": "PIEVERSE",
+          "name": "Pieverse",
+          "action": "BUY",
+          "entry": 4.35,
+          "sl": 4.250069881430667,
+          "tp1": 4.449930118569332,
+          "tp2": 4.499895177853999,
           "confidence": 69
+        },
+        {
+          "coin_id": "optimism",
+          "symbol": "OP",
+          "name": "Optimism",
+          "action": "BUY",
+          "entry": 0.064052,
+          "sl": 0.06331188728263615,
+          "tp1": 0.06479211271736385,
+          "tp2": 0.06516216907604577,
+          "confidence": 63
         }
       ]
     }
