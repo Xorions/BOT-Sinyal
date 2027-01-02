@@ -11317,7 +11317,8 @@
           "sl": 0.02324626742945019,
           "tp1": 0.02222459257054981,
           "tp2": 0.021969173855824715,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP1"
         },
         {
           "coin_id": "useless-3",
@@ -11328,7 +11329,8 @@
           "sl": 0.09634792603476237,
           "tp1": 0.08960007396523763,
           "tp2": 0.08791311094785643,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT SL"
         },
         {
           "coin_id": "fetch-ai",
@@ -11339,6 +11341,36 @@
           "sl": 0.06985760531031071,
           "tp1": 0.06745711575175144,
           "tp2": 0.06692367362762715,
+          "confidence": 63,
+          "result": "HIT TP1"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "session": "PAGI",
+      "saved_at": "2027-01-03T01:04:13+07:00",
+      "signals": [
+        {
+          "coin_id": "virtual-protocol",
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol",
+          "action": "SELL",
+          "entry": 0.266267,
+          "sl": 0.2696939958525503,
+          "tp1": 0.2628400041474497,
+          "tp2": 0.26112650622117456,
+          "confidence": 63
+        },
+        {
+          "coin_id": "memecore",
+          "symbol": "M",
+          "name": "MemeCore",
+          "action": "SELL",
+          "entry": 0.322711,
+          "sl": 0.36457161628348383,
+          "tp1": 0.2838464008436735,
+          "tp2": 0.26441410126551024,
           "confidence": 63
         }
       ]
