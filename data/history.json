@@ -11274,7 +11274,8 @@
           "sl": 0.07600062159938682,
           "tp1": 0.08206337840061319,
           "tp2": 0.08357906760091979,
-          "confidence": 63
+          "confidence": 63,
+          "result": "HIT TP2"
         },
         {
           "coin_id": "pieverse",
@@ -11285,7 +11286,8 @@
           "sl": 4.250069881430667,
           "tp1": 4.449930118569332,
           "tp2": 4.499895177853999,
-          "confidence": 69
+          "confidence": 69,
+          "result": "HIT TP1"
         },
         {
           "coin_id": "optimism",
@@ -11296,6 +11298,47 @@
           "sl": 0.06331188728263615,
           "tp1": 0.06479211271736385,
           "tp2": 0.06516216907604577,
+          "confidence": 63,
+          "result": "HIT TP2"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "session": "MALAM",
+      "saved_at": "2027-01-02T12:22:47+07:00",
+      "signals": [
+        {
+          "coin_id": "plasma",
+          "symbol": "XPL",
+          "name": "Plasma",
+          "action": "SELL",
+          "entry": 0.02273543,
+          "sl": 0.02324626742945019,
+          "tp1": 0.02222459257054981,
+          "tp2": 0.021969173855824715,
+          "confidence": 63
+        },
+        {
+          "coin_id": "useless-3",
+          "symbol": "USELESS",
+          "name": "Useless Coin",
+          "action": "SELL",
+          "entry": 0.092974,
+          "sl": 0.09634792603476237,
+          "tp1": 0.08960007396523763,
+          "tp2": 0.08791311094785643,
+          "confidence": 69
+        },
+        {
+          "coin_id": "fetch-ai",
+          "symbol": "FET",
+          "name": "Artificial Superintelligence Alliance",
+          "action": "SELL",
+          "entry": 0.068524,
+          "sl": 0.06985760531031071,
+          "tp1": 0.06745711575175144,
+          "tp2": 0.06692367362762715,
           "confidence": 63
         }
       ]
